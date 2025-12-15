@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Formulario</title>
+</head>
+
+<body>
+    <h1>Bienvenido a la exp de formulario</h1>
+    <h2>Formulario GET</h2>
+    <!--La propiedad "action" para el formulario sirve -->
+    <!--La propiedad "method" servirá para que lo vamos a usar, es decir, el método que usaremos para enviar los datos de este formulario-->
+    <!--Get es para enviar los valores dentro de los campos mediante la url-->
+    <!--No es recomendable para formularios como login o algo con datos que deberían ser seguros. El get da la info en la URL-->
+    <form action="/formulario.html" method="get">
+        <label for="correo">Coloca tu correo</label>
+        <!--Usaremos el name para referenciar lo que estamos escribiendo-->
+        <input type="email" id="correo" name="correoUsuario">
+        <br>
+        <label for="contraseña">Coloca tu contraseña</label>
+        <input type="password" id="contraseña" name="contraseñaUsuario">
+        <br>
+        <label for="comentarios">Escribe tu comentario:</label><br>
+        <textarea id="comentarios" placeholder="El servicio estuvo..." name="comentarioUsuario"></textarea>
+        <!--El tipo submit es para mandar los datos que se almacenaron en este formulario (tendrá distinta función en base al método)-->
+        <input type="submit">
+    </form>
+    <br>
+    <h1>Este será un formulario con POST</h1>
+    <!--Si te das cuenta, la url ya no se pone nada de tus datos. Simplemente te dice a dónde lo envías, pero no los datos-->
+    <!--Recuerda que un ID, debe ser único e irrepetible dentro del HTML (por ahora, porque debería ser en todo tu proyecto)-->
+    <form action="/formulario.html" method="post">
+        <label for="correo1">Coloca tu correo</label>
+        <input type="email" id="correo1" name="correoUsuario1">
+        <br>
+        <label for="contraseña1">Coloca tu contraseña</label>
+        <input type="password" id="contraseña1" name="contraseñaUsuario1">
+        <br>
+        <label for="comentarios1">Escribe tu comentario:</label><br>
+        <textarea id="comentarios1" placeholder="El servicio estuvo..." name="comentarioUsuario1"></textarea>
+        <input type="submit">
+        <!--¿Dónde podrías ver los datos que mandes?-->
+        <!--Anda al navegador, dale f2 (la consola), te vas a "network", en la parte de abajo donde dice "name" le das click-->
+        <!--Te vas hasta abajo y ahí saldrán los 3 campos-->
+    </form>
+
+    <h1>Botón personalizado en Formulario</h1>
+    <form action="/formulario.html" method="post">
+        <label for="correo1">Coloca tu correo</label>
+        <input type="email" id="correo1" name="correoUsuario1">
+        <br>
+        <label for="contraseña1">Coloca tu contraseña</label>
+        <input type="password" id="contraseña1" name="contraseñaUsuario1">
+        <br>
+        <label for="comentarios1">Escribe tu comentario:</label><br>
+        <textarea id="comentarios1" placeholder="El servicio estuvo..." name="comentarioUsuario1"></textarea>
+        <!--<input type="submit">-->
+        <!--Para tener un botón que tenga la misma funcionalidad que el input submit, solo ponemos la etiqueta <button>-->
+        <!--Y agregamos la propiedad de "type" y colocamos "submit"-->
+        <button type="submit">Soy un botón personalizable</button>
+        <!--Hay dos tipos más:
+        reset: Que es para reiniciar el formulario cuando se le da click
+        button: Que sirve para poder dar click (cuando avances en programación, este tipo será muy utilizado con métodos)
+        -->
+        <button type="reset">Reiniciar formulario</button>
+        <button type="button">Clickeame</button>
+    </form>
+
+</body>
+
+</html>

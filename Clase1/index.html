@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera clase HTML</title>
+</head>
+
+<body>
+    <!--Se recomienda descargar la extensión "Live Server" para que puedan ver lo que hacen-->
+    <!--Para ver sus cambios, deben guardar sus actualizaciones con Ctrl S-->
+    <h1>HOLA MUNDO</h1>
+
+    <!--Son distintos tipos de título, según su prioridad-->
+    <h1>Mi primer título</h1>
+    <h2>Este es mi segundo título</h2>
+    <h3>Este es mi tercer título</h3>
+    <h4>Este es mi cuarto título</h4>
+    <h5>Este es mi quinto título</h5>
+
+    <!--Son para los párrafos-->
+    <p>Esta etiqueta sirve para hacer referencia a los párrafos</p>
+    <!--En caso de querer remarcar algo importante del parrafo, usaremos span (basicamente es una señal silenciosa cuando vayamos a CSS desp)-->
+    <p>Me gusta la <span>carne</span>, la <span>leche</span>, y el <span>pan</span>.</p>
+    <!--Este es un ejemplo del span con CSS-->
+    <p>Ejemplo de <span style="color: blueviolet;">span</span> con <span style="color: aqua;">CSS.</span></p>
+
+    <!--Ahora usaremos el br, basicamente es para dar como un espacio hacia abajo o un "enter"-->
+    <p>Hola</p> <br>
+    <p>Soy</p> <br>
+    <p>Alejandro</p>
+
+    <!--Esta etiqueta sirve para enlaces <a>, solo dar a y enter-->
+    <a href="aquiEsLaURL">Esto es un enlace</a> <br>
+    <!--Ejemplo-->
+    <a href="https://github.com/Addrriel">Mi perfil de Github</a> <br>
+    <!--Si tu quieres abrirlo directamente en una nueva pestaña, aplicamos el target "_blank" dentro de la etiqueta-->
+    <a href="https://github.com/Addrriel" target="_blank">Mi github en otra pestaña</a>
+    <br>
+    <!--Ahora usaremos para poder aplicar imágenes al HTML con la etiqueta <img> -->
+    <!--Solo escriben "img" y luego dan enter. Saldrán dos propiedades: src y alt.-->
+    <!--En src pondrán la ruta de la imagen dentro de la raiz (raiz = carpeta donde está tu code) o el enlace de la imagen que estás viendo-->
+    <!--El alt es para que los usuarios puedan visualizar imagen de qué es en caso que no se cargue-->
+    <img src="nohaynada" alt="Contiene el logo de mi casa">
+
+    <br>
+
+    <!--Imagen con dirección de enlace donde me fui a ver-->
+    <!--Aplicaremos dos propiedades: width: el ancho, y height: el alto-->
+    <img src="https://elcomercio.pe/resizer/v2/6Y2EDIISGFGVFANEVDCR5LCG34.jpg?auth=f58b5c647a09717054d85bb8b9a6bc624bfcb14fe9c60b5246730ea6a513e2b0&width=1198&height=690&quality=75&smart=true"
+        alt="Imagen de url" width="140px" height="140px"> <br>
+    <!--Imagen dentro de mi carpeta donde puedo hacerle referencia para que se le vea-->
+    <!--De preferencia me gusta esta, pero siempre tratar de conseguir imágenes svg para que la página cargue más rápido-->
+    <img src="img/perfilGithub.jpg" alt="Logo Github" width="140px" height="140px">
+
+    <!--Ahora vamos a ver los formularios, generalmente son para los logins o alguna caja de comentarios donde necesitamos mandar info-->
+    <!--Empezaremos con la etiquieta <form> -->
+    <!--Aquí haremos algo nuevo, pondremos una etiqueta dentro de otra para poder tener el formulario-->
+    <form>
+        <!--Usaremos la etiqueta <label>, esta etiqueta es el identificador del campo que creamos a continuación-->
+        <!--El for es el identificador-->
+        <label for="nombre">Escribe tu nombre</label> <br>
+        <!--Usaremos la etiqueta <input> que servirá para crear un campo donde se pueda escribir dentro de la página-->
+        <!--Para que el identificador funcione, necesitamos colocar la propiedad "id" y escribirla exactamente igual que en el for-->
+        <!--Te preguntas. ¿Qué hace esto?, simple. Dale click al "Escribe tu nombre" y te mandará directo a escribir-->
+        <!--Usaremos la etiqueta de placeholder para poder mostrar al usuario que debe escribir en ese campo-->
+        <!--La propiedad <type> sirve para referenciar en el campo, qué tipo de contenido vas a poner (números, texto, fecha, contraseña, etc)-->
+        <input type="text" id="nombre" placeholder="Adriel">
+        <br>
+        <label for="edad">Coloca tu Edad</label>
+        <input type="number" id="edad">
+        <br>
+        <label for="nacimiento">Coloca tu fecha de nacimiento</label>
+        <input type="date" id="nacimiento">
+        <br>
+        <label for="correo">Coloca tu correo</label>
+        <input type="email" id="correo">
+        <br>
+        <!--Aquí escribimos "contraseña" porque no usará en tanta cosa, pero recuerda que esto está realizado por gringos
+        preferible poner en variables o en localizadores las siguientes: "contrasenia" o "password"
+        -->
+        <label for="contraseña">Coloca tu contraseña</label>
+        <input type="password" id="contraseña">
+        <br>
+
+        <!--Ahora usaremos la etiqueta <textarea>, esta sirve para crear un capo donde el usuario pueda escribir libremente lo que quiera-->
+        <!--Se la usa para reseñas, comentarios o descripciones largas. En la parte inferior derecha de la caja, hay un cosito para aumentarle-->
+        <!--o disminuirle el tamaño dinámicamente (me refiero como tu quieras)-->
+        <label for="comentarios">Escribe tu comentario:</label><br>
+        <textarea id="comentarios" placeholder="El servicio estuvo..."></textarea>
+        <br>
+        <!--En caso de querer un tamaño fijo, aplicamos las propiedades "cols" y "rows" (columnas y filas)-->
+        <label for="estatico">Campo de comentarios estático:</label> <br>
+        <!--No es 100% estático solo con HTML, pero sirve para darle un default por así decirlo-->
+        <textarea id="estatico" cols="40" rows="10"></textarea>
+        <br>
+        <!--Ahora vamos a ir a formulario.html para poder explicar mejor-->
+        <a href="formulario.html">Formulario: Explicación</a>
+
+    </form>
+</body>
+
+</html>
